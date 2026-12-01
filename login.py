@@ -240,8 +240,8 @@ def login_page():
                     ui.button(
                         'Acesse o guia do sistema da Procuradoria',
                         icon='menu_book',
-                        on_click=lambda: ui.navigate.to(
-                            'https://drive.google.com/file/d/1xJDRaZhtPZZaOWiB5XSLaCiYy94LIqTJ/view?usp=sharing'
+                        on_click=lambda: ui.run_javascript(
+                            "window.open('https://drive.google.com/file/d/1xJDRaZhtPZZaOWiB5XSLaCiYy94LIqTJ/view?usp=sharing', '_blank')"
                         )
                     ).props('flat no-caps').classes(
                         'w-full text-blue-800 text-xs font-semibold mt-1'
