@@ -241,7 +241,7 @@ def login_page():
                         'Acesse o guia do sistema da Procuradoria',
                         icon='menu_book',
                         on_click=lambda: ui.run_javascript(
-                            "window.open('https://drive.google.com/file/d/1xJDRaZhtPZZaOWiB5XSLaCiYy94LIqTJ/view?usp=sharing', '_blank')"
+                            "window.open('https://drive.google.com/file/d/1n25mhEuusslZgxUhivaKoNbVE6POM6yX/view?usp=sharing', '_blank')"
                         )
                     ).props('flat no-caps').classes(
                         'w-full text-blue-800 text-xs font-semibold mt-1'
