@@ -237,6 +237,16 @@ def login_page():
                         'w-full bg-blue-900 text-white font-bold py-2.5 rounded-lg mt-2 shadow-md'
                     )
 
+                    ui.button(
+                        'Acesse o guia do sistema da Procuradoria',
+                        icon='menu_book',
+                        on_click=lambda: ui.navigate.to(
+                            'https://drive.google.com/file/d/1xJDRaZhtPZZaOWiB5XSLaCiYy94LIqTJ/view?usp=sharing'
+                        )
+                    ).props('flat no-caps').classes(
+                        'w-full text-blue-800 text-xs font-semibold mt-1'
+                    )
+
                 with ui.tab_panel(tab_senha).classes('p-0 flex flex-col gap-3'):
                     ui.label(
                         'Confirme sua senha atual e altere logo em seguida'
