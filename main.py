@@ -12,14 +12,14 @@ inicializar_usuarios()
 # Sistemas e módulos disponíveis no portal.
 SISTEMAS = [
     {
-        'nome': 'Decretos Municipais',
+        'nome': 'Decretos G',
         'descricao': 'Consulta de decretos municipais de Francisco Morato.',
         'url': 'https://decretos-francisco-morato-qrbu.onrender.com',
         'logo': '/static/decretos.png',
         'cor': '#1e3a8a'
     },
     {
-        'nome': 'Decretos (Novo Módulo)',
+        'nome': 'Decretos L',
         'descricao': 'Acesso ao módulo de decretos em decretosl.onrender.com.',
         'url': 'https://decretosl.onrender.com',
         'logo': '/static/decretosl.png',
