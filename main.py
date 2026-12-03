@@ -109,6 +109,13 @@ SISTEMAS = [
         'logo': '/static/leis.png',
         'cor': '#1e3a8a'
     },
+    {
+        'nome': 'Leis Complementares',
+        'descricao': 'Consulta e acompanhamento de leis complementares.',
+        'url': 'https://leiscomplementares.onrender.com',
+        'logo': '/static/lc.png',
+        'cor': '#1d4ed8'
+    },
 ]
 
 
