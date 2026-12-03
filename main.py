@@ -19,6 +19,13 @@ SISTEMAS = [
         'cor': '#1e3a8a'
     },
     {
+        'nome': 'Decretos (Novo Módulo)',
+        'descricao': 'Acesso ao módulo de decretos em decretosl.onrender.com.',
+        'url': 'https://decretosl.onrender.com',
+        'logo': '/static/decretosl.png',
+        'cor': '#1d4ed8'
+    },
+    {
         'nome': 'IEG-M — Índice de Efetividade',
         'descricao': 'Acompanhamento do Índice de Efetividade da Gestão Municipal.',
         'url': 'https://iegm-morato-7aia.onrender.com',
