@@ -12,20 +12,6 @@ inicializar_usuarios()
 # Sistemas e módulos disponíveis no portal.
 SISTEMAS = [
     {
-        'nome': 'Decretos G',
-        'descricao': 'Consulta de decretos municipais de Francisco Morato.',
-        'url': 'https://decretos-francisco-morato-qrbu.onrender.com',
-        'logo': '/static/decretos.png',
-        'cor': '#1e3a8a'
-    },
-    {
-        'nome': 'Decretos L',
-        'descricao': 'Acesso ao módulo de decretos em decretosl.onrender.com.',
-        'url': 'https://decretosl.onrender.com',
-        'logo': '/static/decretosl.png',
-        'cor': '#1d4ed8'
-    },
-    {
         'nome': 'IEG-M — Índice de Efetividade',
         'descricao': 'Acompanhamento do Índice de Efetividade da Gestão Municipal.',
         'url': 'https://iegm-morato-7aia.onrender.com',
@@ -101,6 +87,27 @@ SISTEMAS = [
         'url': 'https://pca-n2aq.onrender.com/',
         'logo': '/static/pca.png',
         'cor': '#1e40af'
+    },
+    {
+        'nome': 'Decretos G',
+        'descricao': 'Consulta de decretos municipais de Francisco Morato.',
+        'url': 'https://decretos-francisco-morato-qrbu.onrender.com',
+        'logo': '/static/decretos.png',
+        'cor': '#1e3a8a'
+    },
+    {
+        'nome': 'Decretos L',
+        'descricao': 'Acesso ao módulo de decretos em decretosl.onrender.com.',
+        'url': 'https://decretosl.onrender.com',
+        'logo': '/static/decretosl.png',
+        'cor': '#1d4ed8'
+    },
+    {
+        'nome': 'Leis',
+        'descricao': 'Consulta e acompanhamento de leis municipais.',
+        'url': 'https://leis.onrender.com',
+        'logo': '/static/leis.png',
+        'cor': '#1e3a8a'
     },
 ]
 
