@@ -116,6 +116,13 @@ SISTEMAS = [
         'logo': '/static/lc.png',
         'cor': '#1d4ed8'
     },
+    {
+        'nome': 'Sistema de Controle Interno',
+        'descricao': 'Acesso ao Sistema de Controle Interno.',
+        'url': 'https://sistema-de-controle-interno.onrender.com/',
+        'logo': '/static/controle.png',
+        'cor': '#1e3a8a'
+    },
 ]
 
 
